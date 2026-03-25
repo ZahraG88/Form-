@@ -1,0 +1,165 @@
+:root {
+  /* ### Primary */
+  --Green-200: hsl(148, 38%, 91%);
+  --Green-600: hsl(169, 82%, 27%);
+  --Green-400: #e0f1e7;
+  --Red: hsl(0, 66%, 54%);
+
+  /* ### Neutral */
+
+  --White: hsl(0, 0%, 100%);
+  --Grey-500: hsl(186, 15%, 59%);
+  --Grey-900: #2b4246;
+
+  /* font weight */
+  --fw-m: 400;
+  --fw-l: 700;
+}
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 1rem;
+}
+body {
+  min-height: 100vh;
+  background: var(--Green-200);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.display-flex {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+h1 {
+  font-size: 2rem;
+  color: var(--);
+  font-weight: 700;
+  padding: 0 0 1.5rem 0;
+}
+
+.star__input {
+  color: var(--Green-600);
+}
+label {
+  color: var(--Grey-900);
+  cursor: pointer;
+}
+#firstName__input,
+#lastName__input,
+#mail__input,
+#message__input {
+  outline: 1px solid var(--Grey-900);
+  border-radius: 5px;
+  padding: 5px;
+  transition: all 0.2s ease-in-out;
+  border: none;
+}
+
+#firstName__input:hover,
+#lastName__input:hover,
+#mail__input:hover,
+#message__input:hover,
+#firstName__input:focus,
+#lastName__input:focus,
+#mail__input:focus,
+#message__input:focus {
+  outline: 1px solid var(--Green-600);
+  cursor: pointer;
+  border: none;
+}
+
+.form-container {
+  background: hsl(0, 0%, 100%);
+  border-radius: 20px;
+  padding: 4rem;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.nameContainer,
+.queryType__input {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.firstNameContainer,
+.lastNameContainer,
+.mailContainer,
+.messageContainer,
+.queryTypeContainer {
+  display: flex;
+  flex-direction: column;
+}
+.generalEnquiryContainer,
+.supportRequestContainer {
+  border: 1px solid var(--Grey-900);
+  background: none;
+  padding: 10px;
+  border-radius: 5px;
+}
+.generalEnquiryContainer.active,
+.supportRequestContainer.active {
+  border: 1px solid var(--Green-600);
+  background: var(--Green-200);
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.firstName__label,
+.lastName__label,
+.mail__label,
+.queryType__label,
+.message__label {
+  margin-bottom: 10px;
+}
+
+#message__input {
+  resize: none;
+  width: 100%;
+  min-height: 100px;
+}
+button {
+  background: var(--Green-600);
+  border: none;
+  color: var(--White);
+  font-weight: var(--fw-m);
+  width: 100%;
+  border-radius: 5px;
+  padding: 2%;
+  transition: all 0.4s ease-in-out;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--Grey-900);
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+  accent-color: var(--Green-600);
+  cursor: pointer;
+}
+
+.errorMessage {
+  color: var(--Red);
+  margin-top: 10px;
+  font-size: 0.8rem;
+  opacity: 0;
+}
+.errorMessage.active {
+  opacity: 1;
+}
+input[type="email"] {
+  background: none;
+}

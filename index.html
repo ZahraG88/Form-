@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Contact form</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="form-container">
+      <h1>Contact Us</h1>
+      <form action="" class="form" id="form">
+        <div class="nameContainer">
+          <div class="firstNameContainer">
+            <label for="firstName__input" class="firstName__label"
+              >First Name <span class="star__input">*</span></label
+            >
+            <input id="firstName__input" type="text" />
+            <p class="errorMessage">This fiels is required</p>
+          </div>
+          <div class="lastNameContainer">
+            <label for="lastName__input" class="lastName__label"
+              >Last Name <span class="star__input">*</span></label
+            >
+            <input id="lastName__input" type="text" />
+            <p class="errorMessage">This fiels is required</p>
+          </div>
+        </div>
+        <div class="mailContainer">
+          <label for="mail__input" class="mail__label"
+            >Email Address <span class="star__input">*</span></label
+          >
+          <input id="mail__input" type="email" />
+          <p class="errorMessage">Please Enter a valid email address</p>
+        </div>
+        <div class="queryTypeContainer">
+          <label class="queryType__label" for=""
+            >Query Type <span class="star__input">*</span></label
+          >
+          <div class="queryType__input disply-flex">
+            <div class="generalEnquiryContainer display-flex">
+              <input
+                type="radio"
+                id="generalEnquiry__input"
+                name="radioInput"
+              />
+              <label for="generalEnquiry__input">General Enquiry</label>
+            </div>
+            <div class="supportRequestContainer display-flex">
+              <input
+                type="radio"
+                id="supportRequest__input"
+                name="radioInput"
+              />
+              <label for="supportRequest__input">Support Request</label>
+            </div>
+            <p class="errorMessage">Please select a query type</p>
+          </div>
+        </div>
+        <div class="messageContainer">
+          <label for="message__input" class="message__label"
+            >Message<span class="star__input">*</span></label
+          >
+          <textarea id="message__input"></textarea>
+          <p class="errorMessage">This fiels is required</p>
+        </div>
+
+        <div class="contentContainer display-flex">
+          <input type="checkbox" id="consent_input" />
+          <label for="consent_input"
+            >I consent to being contacted by the team
+            <span class="star__input">*</span></label
+          >
+          <p class="errorMessage">
+            To submit this form, please consent to being contacted
+          </p>
+        </div>
+
+        <button>Submit</button>
+      </form>
+    </div>
+    <script src="./index.js"></script>
+  </body>
+</html>

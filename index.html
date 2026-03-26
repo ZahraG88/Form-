@@ -61,8 +61,8 @@
               />
               <label for="supportRequest__input">Support Request</label>
             </div>
-            <p class="errorMessage">Please select a query type</p>
           </div>
+          <p class="errorMessage">Please select a query type</p>
         </div>
         <div class="messageContainer">
           <label for="message__input" class="message__label"
@@ -72,12 +72,15 @@
           <p class="errorMessage">This fiels is required</p>
         </div>
 
-        <div class="contentContainer display-flex">
-          <input type="checkbox" id="consent_input" />
-          <label for="consent_input"
-            >I consent to being contacted by the team
-            <span class="star__input">*</span></label
-          >
+        <div class="contentContainer">
+          <span class="contentContainer-content">
+            <input type="checkbox" id="consent_input" />
+            <label for="consent_input"
+              >I consent to being contacted by the team
+              <span class="star__input">*</span></label
+            >
+          </span>
+
           <p class="errorMessage">
             To submit this form, please consent to being contacted
           </p>

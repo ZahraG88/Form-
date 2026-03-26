@@ -153,7 +153,7 @@ input[type="radio"] {
 
 .errorMessage {
   color: var(--Red);
-  margin-top: 10px;
+  /* margin-top: 10px; */
   font-size: 0.8rem;
   opacity: 0;
 }
@@ -162,4 +162,9 @@ input[type="radio"] {
 }
 input[type="email"] {
   background: none;
+}
+.contentContainer-content {
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }

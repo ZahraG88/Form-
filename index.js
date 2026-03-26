@@ -1,7 +1,7 @@
 const form = document.getElementById("form");
 const input = document.querySelectorAll("input,textarea");
 const inputRadio = document.querySelectorAll('input[type="radio"]');
-const queryTypeInputContainer = document.querySelector(".queryType__input");
+const queryTypeInputContainer = document.querySelector(".queryTypeContainer");
 
 const mailInput = document.getElementById("mail__input");
 const regex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
@@ -16,6 +16,14 @@ form.addEventListener("submit", (e) => {
   } else {
     radioError.classList.remove("active");
   }
+  input.forEach((el) => {
+    if (el.type !== "radio") {
+      validatedInputs(el);
+    }
+  });
+});
+
+const validatedInputs = () => {
   input.forEach((inputs) => {
     const container = inputs.closest("div");
     const error = container.querySelector(".errorMessage");
@@ -42,8 +50,13 @@ form.addEventListener("submit", (e) => {
       error.classList.remove("active");
     }
   });
-});
+};
 
+const inputChecked = () => {
+  input.forEach((el) => {
+    el.addEventListener("input", () => validatedInputs(el));
+  });
+};
 const radioStyling = () => {
   inputRadio.forEach((el) =>
     el.addEventListener("click", () => {
@@ -54,6 +67,7 @@ const radioStyling = () => {
     }),
   );
 };
+inputChecked();
 radioStyling();
 
 //mettre à jour les messages d'erreur en temps réel càd lorsqu'on tape, le message d'erreur disparait
